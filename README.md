@@ -76,7 +76,6 @@ The Week 2 practical documentation is maintained separately from the Week 1 Kali
 
 Public files contain sanitized summaries only. Original screenshots, command logs, the Zenmap XML export, topology PDF and the completed final report remain in the private assignment evidence package for submission through the internship's approved channel.
 
-
 ## Week 3 — Password Cracking
 
 The Week 3 mandatory practicals are documented separately:
@@ -86,3 +85,15 @@ The Week 3 mandatory practicals are documented separately:
 - **[PM2 — NetworkWalks Tools](assignments/week-3-password-cracking/PM2-NetworkWalks-Tools/README.md)**
 
 Public screenshots use the original capture filenames with sensitive hashes, recovered passwords and lab flags redacted. Original target PDFs and cracking hashes remain in the private evidence archive.
+
+## Week 4 — Mediroza Penetration Testing
+
+The Week 4 authorised black-box assessment is documented separately:
+
+- **[Week 4 assignment overview](assignments/week-4-mediroza-penetration-testing/README.md)**
+- **[M1 — Initial Access](assignments/week-4-mediroza-penetration-testing/evidence/M1-Initial-Access/README.md)**
+- **[M2 — Data Extraction](assignments/week-4-mediroza-penetration-testing/evidence/M2-Data-Extraction/README.md)**
+- **[M3 — Critical Data Exposure](assignments/week-4-mediroza-penetration-testing/evidence/M3-Critical-Data-Exposure/README.md)**
+- **[Final report upload instructions](assignments/week-4-mediroza-penetration-testing/report/README.md)**
+
+Public Week 4 documentation contains sanitised findings and aggregate results only. Original patient reports, recovered passwords, cracking hashes, the SQL backup, detailed staff/shareholder records and unredacted evidence remain in the private assignment archive.
