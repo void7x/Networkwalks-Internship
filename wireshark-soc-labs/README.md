@@ -1,72 +1,47 @@
-# Wireshark SOC Labs — Cybersecurity Internship Portfolio
+# Wireshark Network Traffic Analysis Labs
 
-A record of six guided Wireshark investigations completed as part of my NetworkWalks cybersecurity internship work. The exercises focused on reading packet captures, reconstructing network conversations and recognising security weaknesses that matter to a Security Operations Centre (SOC).
+A set of six guided network traffic investigations completed during my NetworkWalks cybersecurity internship. The labs covered packet inspection and stream reconstruction across TCP, HTTP, FTP, SIP, and RTP.
 
-![Wireshark lab assessment results](assets/results-summary.svg)
+## What I tried to do
 
-## Results
+I worked through six guided investigations to read packet captures, follow network conversations, and identify traffic that needed security review.
 
-| Lab | Investigation | Score |
-|---|---|---:|
-| 03 | Identify the Attacker's IP | 90/100 |
-| 04 | Follow TCP Stream | 80/100 |
-| 05 | Follow TCP Stream — Part 2 | 100/100 |
-| 06 | HTTP Plain-Text Credential Exposure | 100/100 |
-| 07 | FTP Brute-Force Detection | 100/100 |
-| 08 | VoIP Call Replay and Analysis | 90/100 |
-| **Overall** | **6 practical labs** | **560/600 (93.3%)** |
+## What went wrong
 
-The scores above are transcribed from the six result cards dated 30 October 2026.
+The captures included HTTP form data visible in plaintext and repeated FTP authentication attempts. These findings needed to be understood from the packet flow and related traffic, not from a single packet in isolation.
 
-## Lab documentation
+## What I did
 
-Each lab has a separate write-up describing its objective, the investigation workflow, relevant Wireshark features or display filters, the security lesson, and the assessment score.
+- Inspected packets and protocol fields in Wireshark.
+- Used display filters to narrow down traffic.
+- Reconstructed network streams.
+- Reviewed TCP, HTTP, FTP, SIP, and RTP traffic.
+- Recorded the investigation findings and assessment results.
 
-| Lab | What I practised | Write-up |
-|---|---|---|
-| 03 | SYN traffic review and TCP port-scan interpretation | [Identify the Attacker's IP](labs/lab-03-attacker-ip/README.md) |
-| 04 | TCP conversations and Follow TCP Stream | [Follow TCP Stream](labs/lab-04-follow-tcp-stream/README.md) |
-| 05 | HTTP streams, page content and hidden HTML comments | [Follow TCP Stream — Part 2](labs/lab-05-follow-tcp-stream-part-2/README.md) |
-| 06 | HTTP POST requests and plaintext form-data exposure | [HTTP Plain-Text Credentials](labs/lab-06-http-plain-text-credentials/README.md) |
-| 07 | FTP authentication traffic and brute-force indicators | [Brute-Force Detection](labs/lab-07-brute-force-detection/README.md) |
-| 08 | SIP signalling, RTP media and VoIP stream analysis | [VoIP Call Replay](labs/lab-08-voip-call-replay/README.md) |
+## What I found
 
-## Skills practised
+The six lab scores were:
 
-- **Packet analysis:** packet capture review, display filters, protocol identification and packet-field inspection.
-- **TCP investigation:** conversation review, SYN direction, stream reconstruction and client/server data-flow interpretation.
-- **Application-protocol analysis:** HTTP requests and responses, form submission details, FTP authentication exchanges, SIP call signalling and RTP media.
-- **SOC investigation habits:** following an observable trail, correlating request and response packets, counting repeated events, identifying suspicious patterns and recording evidence.
-- **Security awareness:** plaintext data exposure, weakly protected services, brute-force behaviour and the need for encrypted transport.
+| Investigation | Score |
+|---|---:|
+| Identify the Attacker's IP | 90/100 |
+| Follow TCP Stream | 80/100 |
+| Follow TCP Stream - Part 2 | 100/100 |
+| HTTP Plain-Text Credential Exposure | 100/100 |
+| FTP Brute-Force Detection | 100/100 |
+| VoIP Call Replay and Analysis | 90/100 |
+| **Total** | **560/600 (93.3%)** |
 
-## Investigation workflow
+The work included identifying plaintext HTTP form data and repeated FTP authentication attempts.
 
-1. Start or inspect the capture provided by the lab.
-2. Narrow the packet list with a protocol or field-based display filter.
-3. Inspect packet details, conversations and request/response direction.
-4. Reconstruct a conversation with **Follow TCP Stream** or inspect the relevant protocol stream.
-5. Correlate the observations and identify the security implication.
-6. Record the conclusion and the result shown by the lab.
+## What I would do next
 
-## Scope and responsible sharing
-
-These are **guided training-lab exercises**, not production incident-response cases. The write-ups describe the work at a learning-outcome level and avoid publishing scenario credentials, passwords, sensitive identifiers, payment details, voice content, packet captures or answer keys.
-
-The original NetworkWalks lab guides and answer-key PDFs are not redistributed in this repository. They are training-provider material; share them only where the provider's permission and terms explicitly allow it. Lab 03's procedure guide was not included in the materials supplied for this write-up, so its notes are deliberately limited to the tasks visible on its result card.
-
-No real organisation's network was tested as part of these write-ups. Any future packet captures or screenshots added here should be checked for personal data and secrets before publication.
-
-## Repository contents
-
-- `assets/results-summary.svg` — original vector summary of the six assessment results.
-- `labs/` — individual lab notes and learning outcomes.
+I would repeat the same investigation steps on new packet captures from an authorised lab. I would keep the filters, packet evidence, and written findings together for each case.
 
 ## Tools and protocols
 
-**Tool:** Wireshark  
-**Protocols encountered:** TCP, HTTP, FTP, SIP and RTP  
-**Related concepts:** SYN scanning, TCP stream reconstruction, plaintext credential exposure, brute-force detection, VoIP analysis, HTTPS, TLS and SRTP.
+Wireshark, TCP, HTTP, FTP, SIP, RTP.
 
----
+## Scope
 
-This portfolio is a learning record. It does not claim professional SOC employment or independent testing of live production systems.
+These were guided training labs. They were not production incident-response cases and did not involve testing a live organisation's network.
